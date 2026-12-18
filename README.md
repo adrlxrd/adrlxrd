@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/adrlxrd/adrlxrd/main/banner.svg" alt="Aditya Kumar, B.Tech AI and ML student and co-founder at DuoDomain" width="100%" />
+  <img src="https://raw.githubusercontent.com/adrlxrd/adrlxrd/main/terminal-banner.svg" alt="Aditya, B.Tech AI and ML student, co-founder at DuoDomain" width="100%" />
 </p>
 
 <p align="center">
