@@ -13,7 +13,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=4FD1C5&center=true&vCenter=true&width=640&lines=Machine+learning+projects+end+to+end;Clean%2C+responsive+websites;Building+DuoDomain+with+a+friend" alt="Typing animation" />
 </p>
 
-I build machine-learning projects end to end, and clean, responsive websites. Final-year student at Chhatrapati Shivaji Maharaj University, Mumbai. I like turning an idea into something that runs: data, experiments, honest evaluation, and a small working demo on top.
+I build machine-learning projects end to end, and clean, responsive websites. Btech CSE (AIML) From Mumbai. I like turning an idea into something that runs: data, experiments, honest evaluation, and a small working demo on top.
 
 ## Projects and code
 
