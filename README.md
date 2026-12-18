@@ -3,7 +3,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/adrlxrd/DualFrame-"><img src="https://img.shields.io/badge/WEBSITE-0b2a2e?style=for-the-badge&logo=googlechrome&logoColor=4fd1c5" alt="Website" /></a>
   <a href="mailto:adityaakumar06@outlook.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/adrlxrd"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="#"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
