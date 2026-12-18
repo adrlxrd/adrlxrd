@@ -4,7 +4,7 @@
 
 [LinkedIn](#) · [Email](mailto:adityaakumar06@outlook.com)
 
-Final-year student from Mumbai. I like turning an idea into something that runs: data, experiments, honest evaluation, and a small working demo on top.
+Final-year student at Chhatrapati Shivaji Maharaj University, Mumbai. I like turning an idea into something that runs: data, experiments, honest evaluation, and a small working demo on top.
 
 **Projects and code**
 
@@ -24,6 +24,7 @@ Final-year student from Mumbai. I like turning an idea into something that runs:
 **Tools**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
