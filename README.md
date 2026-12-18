@@ -4,7 +4,7 @@
 
 [LinkedIn](#) · [Email](mailto:adityaakumar06@outlook.com)
 
-Final-year student at Chhatrapati Shivaji Maharaj University, Mumbai. I like turning an idea into something that runs: data, experiments, honest evaluation, and a small working demo on top.
+Final-year student from Mumbai. I like turning an idea into something that runs: data, experiments, honest evaluation, and a small working demo on top.
 
 **Projects and code**
 
