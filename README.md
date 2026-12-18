@@ -1,12 +1,21 @@
-# Aditya Kumar
+<p align="center">
+  <img src="https://raw.githubusercontent.com/adrlxrd/adrlxrd/main/banner.svg" alt="Aditya Kumar, B.Tech AI and ML student and co-founder at DuoDomain" width="100%" />
+</p>
 
-**B.Tech AI & ML student and developer.** I build machine-learning projects end to end, and clean, responsive websites.
+<p align="center">
+  <a href="https://github.com/adrlxrd/DualFrame-"><img src="https://img.shields.io/badge/WEBSITE-0b2a2e?style=for-the-badge&logo=googlechrome&logoColor=4fd1c5" alt="Website" /></a>
+  <a href="mailto:adityaakumar06@outlook.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/adrlxrd"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
 
-[LinkedIn](#) · [Email](mailto:adityaakumar06@outlook.com)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=4FD1C5&center=true&vCenter=true&width=640&lines=Machine+learning+projects+end+to+end;Clean%2C+responsive+websites;Building+DuoDomain+with+a+friend" alt="Typing animation" />
+</p>
 
-Final-year student at Chhatrapati Shivaji Maharaj University, Mumbai. I like turning an idea into something that runs: data, experiments, honest evaluation, and a small working demo on top.
+I build machine-learning projects end to end, and clean, responsive websites. Final-year student at Chhatrapati Shivaji Maharaj University, Mumbai. I like turning an idea into something that runs: data, experiments, honest evaluation, and a small working demo on top.
 
-**Projects and code**
+## Projects and code
 
 | Project | What it is |
 | --- | --- |
@@ -15,30 +24,25 @@ Final-year student at Chhatrapati Shivaji Maharaj University, Mumbai. I like tur
 | [**RSW**](https://github.com/adrlxrd/RSW) | Gym supplements e-commerce site. In progress. |
 | [**DuoDomain**](https://github.com/adrlxrd/duodomain) | A website business I'm building with a friend. In progress. |
 
-**Focus areas**
+## Focus areas
 
 * **Machine learning and data science.** Text classification, multilingual models, evaluation that reports what the numbers do and do not show.
 * **Frontend engineering.** Clean, responsive interfaces using HTML, CSS and JavaScript.
 * **Creative web.** Performance-focused layouts, media optimization and clean UI/UX.
 
-**Tools**
+## GitHub analytics
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=adrlxrd&show_icons=true&hide_border=true&bg_color=0d1117&title_color=0e75b6&icon_color=4fd1c5&text_color=9fc3c0&count_private=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adrlxrd&layout=compact&hide_border=true&bg_color=0d1117&title_color=0e75b6&text_color=9fc3c0" alt="Most used languages" />
+</p>
 
-**Activity**
+## Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adrlxrd/adrlxrd/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adrlxrd/adrlxrd/output/github-snake.svg" />
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/adrlxrd/adrlxrd/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adrlxrd/adrlxrd/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adrlxrd/adrlxrd/output/pacman-contribution-graph.svg" />
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/adrlxrd/adrlxrd/output/pacman-contribution-graph.svg" />
 </picture>
 
-<sub>Public repositories · Updated periodically.</sub>
+<sub>Public repositories · Updated daily.</sub>
