@@ -45,10 +45,10 @@ I build machine-learning projects end to end, and clean, responsive websites. Bt
   <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/adrlxrd/adrlxrd/output/pacman-contribution-graph.svg" />
 </picture>
 
-<picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adrlxrd/adrlxrd/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adrlxrd/adrlxrd/pacman-output/pacman-contribution-graph.svg?game=pacman">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/adrlxrd/adrlxrd/pacman-output/pacman-contribution-graph.svg?game=pacman">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adrlxrd/adrlxrd/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adrlxrd/adrlxrd/output/github-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/adrlxrd/adrlxrd/output/github-snake.svg" />
 </picture>
 
 <sub>Public repositories · Updated daily.</sub>
