@@ -14,6 +14,7 @@
 <a href="https://github.com/adrlxrd/DualFrame-"><img src="https://img.shields.io/badge/Website-001845?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" /></a>
 <a href="mailto:adityaakumar06@outlook.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/adrlxrd"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://discord.com/users/798523253768978432"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 <a href="#"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
 <br /><br />
@@ -100,23 +101,25 @@ flowchart LR
 
 **Machine Learning & Data**
 
-<img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn&theme=dark" alt="ML and data stack" />
+<p>
+  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn&theme=dark" height="48" alt="Python, PyTorch, TensorFlow, scikit-learn" />&nbsp;<img src="https://raw.githubusercontent.com/adrlxrd/adrlxrd/main/pandas-numpy.svg" height="48" alt="pandas, NumPy" />
+</p>
+
+**Data & Workflow**
+
+<p>
+  <img src="https://raw.githubusercontent.com/adrlxrd/adrlxrd/main/ml-tools.svg" height="48" alt="Jupyter, Streamlit, LaTeX, Hugging Face" />
+</p>
 
 **Web & Frontend**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,vercel&theme=dark" alt="Web stack" />
+<img src="https://skillicons.dev/icons?i=html,css,js,vercel&theme=dark" height="48" alt="HTML, CSS, JavaScript, Vercel" />
 
 **Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Tools" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" height="48" alt="Git, GitHub, VS Code" />
 
-*Also working with:* `pandas` `NumPy` `Transformers (XLM-R)` `Jupyter` `Streamlit` `LaTeX` `TF-IDF` `Text Classification`
-
-<br />
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/adrlxrd/adrlxrd/main/quote-card.svg" alt="Rotating quotes" width="800" />
-</div>
+*Also working with:* `Transformers (XLM-R)` `TF-IDF` `Text Classification`
 
 ---
 
@@ -136,9 +139,9 @@ flowchart LR
 ### 🐍 Contribution Snake
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adrlxrd/adrlxrd/snake-output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adrlxrd/adrlxrd/snake-output/github-snake.svg" />
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/adrlxrd/adrlxrd/snake-output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adrlxrd/adrlxrd/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adrlxrd/adrlxrd/output/github-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/adrlxrd/adrlxrd/output/github-snake.svg" />
 </picture>
 
 ---
@@ -180,7 +183,7 @@ aditya
 
 $ cat contact.txt
 email   : adityaakumar06@outlook.com
-github  : github.com/adrlxrd
+github  : [github.com/adrlxrd](https://github.com/adrlxrd)
 status  : open to collaborations and project ideas
 
 $ ./start-project.sh
