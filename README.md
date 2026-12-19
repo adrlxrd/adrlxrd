@@ -138,14 +138,6 @@ flowchart LR
   <img src="https://streak-stats.demolab.com/?user=adrlxrd&theme=transparent&hide_border=true" alt="GitHub Streak" />
 </p>
 
-### 🎮 Contribution Graph
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adrlxrd/adrlxrd/output/pacman-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adrlxrd/adrlxrd/output/pacman-contribution-graph.svg" />
-  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/adrlxrd/adrlxrd/output/pacman-contribution-graph.svg" />
-</picture>
-
 ### 🐍 Contribution Snake
 
 <picture>
