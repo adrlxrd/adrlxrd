@@ -11,7 +11,6 @@
 
 <br />
 
-<a href="https://github.com/adrlxrd/DualFrame-"><img src="https://img.shields.io/badge/Website-001845?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" /></a>
 <a href="mailto:adityaakumar06@outlook.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/adrlxrd"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://discord.com/users/798523253768978432"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
