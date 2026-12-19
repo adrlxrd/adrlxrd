@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104.25" height="48" viewBox="0 0 556 256" role="img" aria-label="pandas, NumPy">
+  <title>pandas, NumPy</title>
+
+  
+  <g transform="translate(0, 0)">
+    <title>pandas</title>
+    <rect width="256" height="256" rx="60" fill="#242938" />
+    <rect x="67" y="82" width="20" height="134" rx="1.5" fill="#FFFFFF" />
+    <rect x="101" y="50" width="20" height="40" rx="1.5" fill="#FFFFFF" />
+    <rect x="101" y="101" width="20" height="19" rx="1.5" fill="#FFCA00" />
+    <rect x="101" y="131" width="20" height="40" rx="1.5" fill="#FFFFFF" />
+    <rect x="135" y="85" width="20" height="40" rx="1.5" fill="#FFFFFF" />
+    <rect x="135" y="136" width="20" height="19" rx="1.5" fill="#E70488" />
+    <rect x="135" y="166" width="20" height="40" rx="1.5" fill="#FFFFFF" />
+    <rect x="169" y="40" width="20" height="134" rx="1.5" fill="#FFFFFF" />
+  </g>
+
+  
+  <g transform="translate(300, 0)">
+    <title>NumPy</title>
+    <rect width="256" height="256" rx="60" fill="#242938" />
+    <polygon points="128,44 201,86 128,128 55,86" fill="#5AC4E8" />
+    <polygon points="128,128 201,86 201,170 128,212" fill="#4DABCF" />
+    <polygon points="55,86 128,128 128,212 55,170" fill="#4D77CF" />
+    <g stroke="#242938" stroke-width="6.5">
+      <line x1="91.5" y1="65" x2="164.5" y2="107" />
+      <line x1="164.5" y1="65" x2="91.5" y2="107" />
+      <line x1="128" y1="170" x2="201" y2="128" />
+      <line x1="164.5" y1="107" x2="164.5" y2="191" />
+    </g>
+    <g stroke="#242938" stroke-width="8" stroke-linecap="butt">
+      <line x1="128" y1="128" x2="55" y2="86" />
+      <line x1="128" y1="128" x2="201" y2="86" />
+      <line x1="128" y1="128" x2="128" y2="212" />
+    </g>
+    <path d="M 65.2 164.1 L 65.2 103.7 L 81.3 112.9 L 101.7 160.8 L 101.7 124.7 L 117.8 133.9 L 117.8 194.3 L 101.7 185.1 L 81.3 137.2 L 81.3 173.3 Z" fill="#FFFFFF" />
+  </g>
+</svg>
