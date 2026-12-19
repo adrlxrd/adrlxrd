@@ -101,14 +101,22 @@ flowchart LR
 **Machine Learning & Data**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn&theme=dark" height="48" alt="Python, PyTorch, TensorFlow, scikit-learn" />&nbsp;<img src="https://raw.githubusercontent.com/adrlxrd/adrlxrd/main/pandas-numpy.svg" height="48" alt="pandas, NumPy" />
+  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn&theme=dark" height="48" alt="Python, PyTorch, TensorFlow, scikit-learn" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/pandas-242938?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/NumPy-242938?style=for-the-badge&logo=numpy&logoColor=4DABCF" alt="NumPy" />
 </p>
 
 **Data & Workflow**
 
 <p>
-  <img src="https://raw.githubusercontent.com/adrlxrd/adrlxrd/main/ml-tools.svg" height="48" alt="Jupyter, Streamlit, LaTeX, Hugging Face" />
+  <img src="https://img.shields.io/badge/Jupyter-242938?style=for-the-badge&logo=jupyter&logoColor=F37626" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/Streamlit-242938?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/LaTeX-242938?style=for-the-badge&logo=latex&logoColor=white" alt="LaTeX" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-242938?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" />
 </p>
+
 
 **Web & Frontend**
 
