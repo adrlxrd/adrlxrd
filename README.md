@@ -206,12 +206,6 @@ $ ./start-project.sh
   <img src="https://img.shields.io/badge/Start%20a%20Project-Email%20Me-0A66C2?style=for-the-badge&logo=gmail&logoColor=white" alt="Start a project" />
 </a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dev1xen/dev1xen/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dev1xen/dev1xen/output/github-snake.svg" />
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/dev1xen/dev1xen/output/github-snake.svg" />
-</picture>
-
 <br /><br />
 
 <sub>Open to collaborations, project ideas and interesting builds.</sub>
