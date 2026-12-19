@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="329.25" height="48" viewBox="0 0 1756 256" role="img" aria-label="pandas, NumPy, Jupyter, Streamlit, LaTeX, Hugging Face">
+  <title>pandas, NumPy, Jupyter, Streamlit, LaTeX, Hugging Face</title>
+  <defs>
+    <clipPath id="hf-mouth">
+      <path d="M 98 122 Q 128 130 158 122 C 158 147 144 155 128 155 C 112 155 98 147 98 122 Z" />
+    </clipPath>
+  </defs>
+
+  
+  <g transform="translate(0, 0)">
+    <title>pandas</title>
+    <rect width="256" height="256" rx="60" fill="#242938" />
+    <rect x="67" y="82" width="20" height="134" rx="1.5" fill="#FFFFFF" />
+    <rect x="101" y="50" width="20" height="40" rx="1.5" fill="#FFFFFF" />
+    <rect x="101" y="101" width="20" height="19" rx="1.5" fill="#FFCA00" />
+    <rect x="101" y="131" width="20" height="40" rx="1.5" fill="#FFFFFF" />
+    <rect x="135" y="85" width="20" height="40" rx="1.5" fill="#FFFFFF" />
+    <rect x="135" y="136" width="20" height="19" rx="1.5" fill="#E70488" />
+    <rect x="135" y="166" width="20" height="40" rx="1.5" fill="#FFFFFF" />
+    <rect x="169" y="40" width="20" height="134" rx="1.5" fill="#FFFFFF" />
+  </g>
+
+  
+  <g transform="translate(300, 0)">
+    <title>NumPy</title>
+    <rect width="256" height="256" rx="60" fill="#242938" />
+    
+    <polygon points="128,44 201,86 128,128 55,86" fill="#5AC4E8" />
+    <polygon points="128,128 201,86 201,170 128,212" fill="#4DABCF" />
+    <polygon points="55,86 128,128 128,212 55,170" fill="#4D77CF" />
+    
+    <g stroke="#242938" stroke-width="6.5">
+      <line x1="91.5" y1="65" x2="164.5" y2="107" />
+      <line x1="164.5" y1="65" x2="91.5" y2="107" />
+      <line x1="128" y1="170" x2="201" y2="128" />
+      <line x1="164.5" y1="107" x2="164.5" y2="191" />
+    </g>
+    
+    <g stroke="#242938" stroke-width="8" stroke-linecap="butt">
+      <line x1="128" y1="128" x2="55" y2="86" />
+      <line x1="128" y1="128" x2="201" y2="86" />
+      <line x1="128" y1="128" x2="128" y2="212" />
+    </g>
+    
+    <path d="M 65.2 164.1 L 65.2 103.7 L 81.3 112.9 L 101.7 160.8 L 101.7 124.7 L 117.8 133.9 L 117.8 194.3 L 101.7 185.1 L 81.3 137.2 L 81.3 173.3 Z" fill="#FFFFFF" />
+  </g>
+
+  
+  <g transform="translate(600, 0)">
+    <title>Jupyter</title>
+    <rect width="256" height="256" rx="60" fill="#242938" />
+    <path d="M 56 112 A 72 56 0 0 1 200 112 A 72 28 0 0 0 56 112 Z" fill="#F37626" />
+    <path d="M 56 144 A 72 56 0 0 0 200 144 A 72 28 0 0 1 56 144 Z" fill="#F37626" />
+    <circle cx="70" cy="62" r="7.5" fill="#8C939A" />
+    <circle cx="182" cy="56" r="10.5" fill="#B5BBC2" />
+    <circle cx="72" cy="202" r="13" fill="#9AA1A8" />
+  </g>
+
+  
+  <g transform="translate(900, 0)">
+    <title>Streamlit</title>
+    <rect width="256" height="256" rx="60" fill="#242938" />
+    <polygon points="44,102 76,178 128,149" fill="#FF4B4B" />
+    <polygon points="128,76 99,132.7 128,149 157,132.7" fill="#FF6E6E" />
+    <polygon points="212,102 180,178 128,149" fill="#D6303E" />
+    <polygon points="76,178 180,178 128,149" fill="#A82430" />
+  </g>
+
+  
+  <g transform="translate(1200, 0)">
+    <title>LaTeX</title>
+    <rect width="256" height="256" rx="60" fill="#242938" />
+    <g font-family="Georgia, &#39;Times New Roman&#39;, Times, serif" font-weight="700" fill="#FFFFFF">
+      <text x="30" y="143" font-size="64">L</text>
+      <text x="61" y="127" font-size="42">A</text>
+      <text x="91" y="143" font-size="64">T</text>
+      <text x="133" y="158" font-size="64">E</text>
+      <text x="175" y="143" font-size="64">X</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(1500, 0)">
+    <title>Hugging Face</title>
+    <rect width="256" height="256" rx="60" fill="#242938" />
+    
+    <circle cx="128" cy="112" r="66" fill="#FFD21E" stroke="#E59800" stroke-width="4" />
+    
+    <ellipse cx="87" cy="120" rx="11.5" ry="7" fill="#FF9D0B" opacity="0.55" />
+    <ellipse cx="169" cy="120" rx="11.5" ry="7" fill="#FF9D0B" opacity="0.55" />
+    
+    <path d="M 91 102 Q 102 88 113 102" fill="none" stroke="#2D1E12" stroke-width="8.5" stroke-linecap="round" />
+    <path d="M 143 102 Q 154 88 165 102" fill="none" stroke="#2D1E12" stroke-width="8.5" stroke-linecap="round" />
+    
+    <path d="M 98 122 Q 128 130 158 122 C 158 147 144 155 128 155 C 112 155 98 147 98 122 Z" fill="#2D1E12" />
+    <g clip-path="url(#hf-mouth)">
+      <ellipse cx="128" cy="153" rx="20" ry="12" fill="#F24957" />
+    </g>
+    
+    <path d="M 66 207 C 48 200 42 183 44 166 C 45 156 55 156 56 166 L 58 176 L 58 158 C 59 148 70 148 71 158 L 73 172 L 74 154 C 75 144 86 144 87 155 L 89 170 L 91 159 C 93 150 103 152 102 162 L 100 178 Q 110 172 114 180 Q 117 188 106 196 C 96 206 80 211 66 207 Z" fill="#FFD21E" stroke="#4A2F11" stroke-width="4.5" stroke-linejoin="round" />
+    <path d="M 190 207 C 208 200 214 183 212 166 C 211 156 201 156 200 166 L 198 176 L 198 158 C 197 148 186 148 185 158 L 183 172 L 182 154 C 181 144 170 144 169 155 L 167 170 L 165 159 C 163 150 153 152 154 162 L 156 178 Q 146 172 142 180 Q 139 188 150 196 C 160 206 176 211 190 207 Z" fill="#FFD21E" stroke="#4A2F11" stroke-width="4.5" stroke-linejoin="round" />
+  </g>
+</svg>
