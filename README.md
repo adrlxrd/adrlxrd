@@ -100,7 +100,11 @@ flowchart LR
 
 **Machine Learning & Data**
 
-<img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,pandas,numpy,sklearn&theme=dark" alt="ML and data stack" />
+<img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn&theme=dark" alt="ML and data stack" />
+
+**Data & Workflow**
+
+<img src="https://raw.githubusercontent.com/adrlxrd/adrlxrd/main/ml-tools.svg" alt="pandas, NumPy, Jupyter, Streamlit, LaTeX, Hugging Face" height="60" />
 
 **Web & Frontend**
 
@@ -110,13 +114,7 @@ flowchart LR
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Tools" />
 
-*Also working with:* `Transformers (XLM-R)` `Jupyter` `Streamlit` `LaTeX` `TF-IDF` `Text Classification`
-
-<br />
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/adrlxrd/adrlxrd/main/quote-card.svg" alt="Rotating quotes" width="800" />
-</div>
+*Also working with:* `Transformers (XLM-R)` `TF-IDF` `Text Classification`
 
 ---
 
